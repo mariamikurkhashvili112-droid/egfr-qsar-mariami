@@ -10,8 +10,8 @@ Author: Mariami Kurkhashvili
 EGFR inhibitors drawn from ChEMBL, via the TeachOpenCADD teaching collection.
 After removing rows with missing values and structures RDKit could not read, 5568 compounds
 were left. They contain 1919 distinct Murcko scaffolds. The average molecular weight is
-444.2 Da and 54.8 per cent of the compounds break none of Lipinski's four rules,
-so this is a library of fairly drug-like molecules rather than fragments or natural products.
+444.2 Da and 54.8 per cent of the compounds break none of Lipinski's four rules.
+The rest break at least one, and the heaviest molecule weighs 2297 Da.
 
 Source: https://raw.githubusercontent.com/volkamerlab/teachopencadd/master/teachopencadd/talktorials/T002_compound_adme/data/EGFR_compounds.csv
 
@@ -50,6 +50,10 @@ training compound by Tanimoto similarity and compared that with the size of the
 prediction error. The average similarity to the nearest training compound is 0.655.
 The average error by band was 0.89, 0.81, 0.64 log units, going from the least similar
 compounds to the most similar.
+
+The error fell only gently as similarity rose, and even in the most similar band some
+predictions missed by more than 2 log units. I would treat any prediction for a
+compound with a similarity below about 0.4 with particular caution.
 
 A prediction for a molecule that sits far from everything in the training set is
 not worth much, however confident the number looks. Anyone using this model should
