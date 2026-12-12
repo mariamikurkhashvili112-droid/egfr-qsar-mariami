@@ -1,0 +1,23 @@
+{
+  "project": "egfr-qsar-mariami",
+  "author": "Mariami Kurkhashvili",
+  "dataset": "egfr",
+  "data_source": "https://raw.githubusercontent.com/volkamerlab/teachopencadd/master/teachopencadd/talktorials/T002_compound_adme/data/EGFR_compounds.csv",
+  "endpoint": "pIC50",
+  "n_compounds": 5568,
+  "n_scaffolds": 1919,
+  "lipinski_pass_percent": 54.8,
+  "mean_molecular_weight": 444.2,
+  "features": "Morgan fingerprint, radius 2, 2048 bits",
+  "model": "RandomForestRegressor(n_estimators=150, min_samples_leaf=2)",
+  "random_split_r2": 0.695,
+  "random_split_rmse": 0.792,
+  "random_split_mae": 0.577,
+  "scaffold_split_r2": 0.326,
+  "scaffold_split_rmse": 0.919,
+  "y_scramble_r2": -0.203,
+  "mean_nearest_neighbour_similarity": 0.655,
+  "seed": 42,
+  "rdkit_version": "2026.09.3",
+  "sklearn_version": "1.6.1"
+}
