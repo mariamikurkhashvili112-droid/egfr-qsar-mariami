@@ -4,6 +4,7 @@ I built this model during the computer-aided drug design bootcamp run by The
 Insilico Lab. It predicts pIC50 from the structure of a molecule.
 
 Author: Mariami Kurkhashvili
+DOI: https://doi.org/10.5281/zenodo.25131006
 
 ## The data
 
